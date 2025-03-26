@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import Link from "next/link";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -30,8 +31,8 @@ export default function RootLayout({
               <div>
                 <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
                 <ul className="space-y-2">
-                  <li><a href="/properties" className="text-gray-400 hover:text-white">Properties</a></li>
-                  <li><a href="/contact" className="text-gray-400 hover:text-white">Contact</a></li>
+                  <li><Link href="/properties" className="text-gray-400 hover:text-white">Properties</Link></li>
+                  <li><Link href="/contact" className="text-gray-400 hover:text-white">Contact</Link></li>
                 </ul>
               </div>
               <div>
@@ -41,7 +42,7 @@ export default function RootLayout({
               </div>
             </div>
             <div className="mt-8 pt-8 border-t border-gray-800 text-center text-gray-400">
-              <p>&copy; {new Date().getFullYear()} BillyKHomes. All rights reserved.</p>
+              <p>© {new Date().getFullYear()} BillyKHomes. All rights reserved.</p>
             </div>
           </div>
         </footer>

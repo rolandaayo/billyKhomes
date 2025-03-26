@@ -168,7 +168,7 @@ export default function Home() {
                   </div>
                   <h3 className="text-lg sm:text-xl font-semibold ml-3">Security Deposit</h3>
                 </div>
-                <p className="text-sm sm:text-base text-gray-600">Equal to one month's rent, refundable upon move-out inspection.</p>
+                <p className="text-sm sm:text-base text-gray-600">Equal to one months rent, refundable upon move-out inspection.</p>
               </motion.div>
               <motion.div 
                 whileHover={{ scale: 1.05 }}
