@@ -54,7 +54,7 @@ export default function Home() {
     setTimeout(() => setIsLoading(false), 1500);
   }, []);
 
-  const filterProperties = (filter) => {
+  const filterProperties = (filter: string) => {
     setActiveFilter(filter);
     if (filter === 'all') {
       setFilteredProperties(featuredProperties);
