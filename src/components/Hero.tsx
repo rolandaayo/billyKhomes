@@ -16,7 +16,7 @@ const Hero = () => {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img
-          src="/house-background.jpg"
+          src="/images/bg.webp"
           alt="House exterior"
           className="w-full h-full object-cover"
         />
