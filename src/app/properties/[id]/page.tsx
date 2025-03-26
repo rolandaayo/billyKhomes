@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { useParams } from 'next/navigation';
 
 // Sample data - In a real app, this would come from an API or database
-const properties = {
+const properties: { [key: string]: { id: string; title: string; price: number; location: string; bedrooms: number; bathrooms: number; sqft: number; imageUrl: string; description: string; features: string[]; agent: { name: string; phone: string; email: string; image: string; }; }; } = {
   '1': {
     id: '1',
     title: 'Modern Luxury Villa',
@@ -80,7 +80,6 @@ const properties = {
     }
   }
 };
-
 export default function PropertyDetails() {
   const params = useParams();
   const id = params.id as string;
