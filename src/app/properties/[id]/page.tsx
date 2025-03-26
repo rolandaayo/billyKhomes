@@ -12,7 +12,7 @@ const properties = {
     bedrooms: 5,
     bathrooms: 4,
     sqft: 4500,
-    imageUrl: '/property1.jpg',
+    imageUrl: '/images/apt-1.webp',
     description: 'This stunning modern villa offers the perfect blend of luxury and comfort. Features include a gourmet kitchen, spacious master suite, and resort-style pool.',
     features: [
       'Gourmet Kitchen',
@@ -26,7 +26,7 @@ const properties = {
       name: 'John Smith',
       phone: '(555) 123-4567',
       email: 'john@billykhomes.com',
-      image: '/agent1.jpg'
+      image: '/images/apt-1.webp'
     }
   },
   '2': {
@@ -37,7 +37,7 @@ const properties = {
     bedrooms: 4,
     bathrooms: 3,
     sqft: 3800,
-    imageUrl: '/property2.jpg',
+    imageUrl: '/images/apt-2.webp',
     description: 'Experience luxury beachfront living in this stunning oceanfront property. Enjoy breathtaking views and direct beach access.',
     features: [
       'Ocean Views',
@@ -51,7 +51,7 @@ const properties = {
       name: 'Sarah Johnson',
       phone: '(555) 234-5678',
       email: 'sarah@billykhomes.com',
-      image: '/agent2.jpg'
+      image: '/images/apt-2.webp'
     }
   },
   '3': {
@@ -62,7 +62,7 @@ const properties = {
     bedrooms: 3,
     bathrooms: 2,
     sqft: 2200,
-    imageUrl: '/property3.jpg',
+    imageUrl: '/images/apt-3.webp',
     description: 'Live in the heart of downtown in this luxurious penthouse with stunning city views and modern amenities.',
     features: [
       'City Views',
@@ -76,7 +76,7 @@ const properties = {
       name: 'Michael Brown',
       phone: '(555) 345-6789',
       email: 'michael@billykhomes.com',
-      image: '/agent3.jpg'
+      image: '/images/apt-3.webp'
     }
   }
 };
