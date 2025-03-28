@@ -1,7 +1,7 @@
 <div align="center">
-  <h2 align="center">Bankist</h2>
+  <h2 align="center">Billy K Homes</h2>
 
-  "Bankist" – A Simple Banking Application <br/> Built using Next.js and TailwindCSS.
+  "Billy K Homes" – A Simple Banking Application <br/> Built using Next.js and TailwindCSS.
 
   <a href="#"><strong>➥ Live Demo</strong></a>
 
@@ -19,20 +19,22 @@ Before you begin, ensure you have met the following requirements:
 
 * [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
 
-### Installing Bankist
+### Installing Billy K Homes
 
-To install **Bankist**, run this command on your git bash:
+To install **Billy K Homes**, run this command on your git bash:
 
 Linux and macOS:
 
 ```bash
-sudo git clone https://github.com/rolandaayo/bankist.git
+
+sudo git clone https://github.com/billykhomes/bankist.git
 ```
 
 Windows:
 
 ```bash
-git clone https://github.com/rolandaayo/bankist.git
+
+git clone https://github.com/billykhomes/bankist.git
 ```
 
 ## 💬 Contact
