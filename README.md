@@ -27,14 +27,14 @@ Linux and macOS:
 
 ```bash
 
-sudo git clone https://github.com/billykhomes/bankist.git
+sudo git clone https://github.com/rolandaayo/billykhomes/.git
 ```
 
 Windows:
 
 ```bash
 
-git clone https://github.com/billykhomes/bankist.git
+git clone https://github.com/rolandaayo/billykhomes/.git
 ```
 
 ## 💬 Contact
